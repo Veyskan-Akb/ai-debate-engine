@@ -1,0 +1,15 @@
+# Secrets
+.env
+*.env
+
+# Debate output
+debate_*.json
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Editor
+.vscode/
